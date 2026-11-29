@@ -27,3 +27,7 @@ python manage.py runserver     # http://127.0.0.1:8000
 ## Tecnologias
 
 Python, Django, SQLite, HTML, JavaScript.
+
+## Licença
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): livre para usar, estudar e modificar para fins não comerciais. Uso comercial ou venda não é permitido sem autorização.
